@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editor junk
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local environment and Python cache
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
